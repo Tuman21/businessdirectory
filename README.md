@@ -73,6 +73,33 @@ Add matching images under `public/images/`, then push to `main`.
 | `npm run build` | Production build to `dist/` |
 | `npm run preview` | Preview production build locally |
 
-## Analytics
+## Analytics (Google Analytics 4)
 
-Set `VITE_GA4_MEASUREMENT_ID` in a local `.env` file or as a GitHub Actions repository secret if you want GA4 in production builds. When unset, click tracking is a no-op.
+Measurement ID: **G-EJMHXW5GR3**
+
+All analytics settings live in one place: [`src/config/analytics.ts`](src/config/analytics.ts). To change the GA4 property later, update `VITE_GA4_MEASUREMENT_ID` in:
+
+- [`.env.production`](.env.production) — used for GitHub Pages builds
+- [`.env`](.env) — optional, for local dev (copy from `.env.example`)
+- [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) — CI build env var
+
+### What gets tracked
+
+| Event | When | Key parameters |
+|---|---|---|
+| `page_view` | Every visit (automatic via gtag config) | Standard GA4 traffic metrics |
+| `business_click` | User clicks a business card | `business_id`, `business_name`, `link_type`, plus `link_url` or `phone` |
+
+Each card is tracked separately via its `id` in `public/businesses.json`. When you add or rename businesses in JSON, analytics follows automatically — no code changes needed.
+
+### View reports in GA4
+
+1. **Site traffic:** Reports → **Acquisition** or **Realtime**
+2. **All card clicks:** Reports → **Engagement** → **Events** → `business_click`
+3. **Per-card breakdown:** Explore → create a report with event `business_click`, dimension `business_id` (register as a custom dimension in GA4 Admin first for easier filtering)
+
+To register custom dimensions in GA4 Admin → **Custom definitions**, add:
+
+- `business_id` (Event scope)
+- `business_name` (Event scope)
+- `link_type` (Event scope)
