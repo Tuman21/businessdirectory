@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Metro Auto Repair">
+  <rect width="800" height="600" fill="#b45309"/>
+  <rect x="0" y="400" width="800" height="200" fill="#292524"/>
+  <text x="40" y="540" fill="#ffffff" font-family="system-ui, sans-serif" font-size="44" font-weight="700">Metro Auto Repair</text>
+</svg>

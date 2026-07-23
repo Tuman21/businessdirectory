@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Sunrise Cafe">
+  <rect width="800" height="600" fill="#c2410c"/>
+  <rect x="0" y="400" width="800" height="200" fill="#1c1917"/>
+  <text x="40" y="540" fill="#ffffff" font-family="system-ui, sans-serif" font-size="48" font-weight="700">Sunrise Cafe</text>
+</svg>

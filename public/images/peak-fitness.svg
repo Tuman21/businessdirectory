@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Peak Fitness Studio">
+  <rect width="800" height="600" fill="#be123c"/>
+  <rect x="0" y="400" width="800" height="200" fill="#450a0a"/>
+  <text x="40" y="540" fill="#ffffff" font-family="system-ui, sans-serif" font-size="42" font-weight="700">Peak Fitness Studio</text>
+</svg>

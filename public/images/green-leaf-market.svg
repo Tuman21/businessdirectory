@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Green Leaf Market">
+  <rect width="800" height="600" fill="#15803d"/>
+  <rect x="0" y="400" width="800" height="200" fill="#14532d"/>
+  <text x="40" y="540" fill="#ffffff" font-family="system-ui, sans-serif" font-size="44" font-weight="700">Green Leaf Market</text>
+</svg>

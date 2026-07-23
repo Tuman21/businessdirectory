@@ -1,0 +1,46 @@
+{
+  "businesses": [
+    {
+      "id": "sunrise-cafe",
+      "name": "Sunrise Cafe",
+      "imageUrl": "/images/sunrise-cafe.svg",
+      "link": "https://example.com/sunrise-cafe",
+      "type": "website"
+    },
+    {
+      "id": "oakwood-plumbing",
+      "name": "Oakwood Plumbing",
+      "imageUrl": "/images/oakwood-plumbing.svg",
+      "phone": "+1-555-0101",
+      "type": "phone"
+    },
+    {
+      "id": "green-leaf-market",
+      "name": "Green Leaf Market",
+      "imageUrl": "/images/green-leaf-market.svg",
+      "link": "https://example.com/green-leaf",
+      "type": "website"
+    },
+    {
+      "id": "metro-auto-repair",
+      "name": "Metro Auto Repair",
+      "imageUrl": "/images/metro-auto-repair.svg",
+      "phone": "+1-555-0202",
+      "type": "phone"
+    },
+    {
+      "id": "harbor-bookshop",
+      "name": "Harbor Bookshop",
+      "imageUrl": "/images/harbor-bookshop.svg",
+      "link": "https://example.com/harbor-books",
+      "type": "website"
+    },
+    {
+      "id": "peak-fitness",
+      "name": "Peak Fitness Studio",
+      "imageUrl": "/images/peak-fitness.svg",
+      "phone": "+1-555-0303",
+      "type": "phone"
+    }
+  ]
+}
